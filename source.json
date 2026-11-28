@@ -31,6 +31,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.31",
+          "buildVersion": "116",
+          "date": "2026-11-28",
+          "size": 2291693,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.31/WQFiles.ipa",
+          "localizedDescription": "Change a file's or folder's permissions in Get Info, Import as Backup of Apps Manager backups works on iOS 27.2.1, and \"Backup was edited\" names the files that changed.",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.30",
           "buildVersion": "115",
           "date": "2026-11-26",
@@ -334,10 +343,10 @@
       "iconURL": "https://github.com/hseons.png",
       "versions": [
         {
-          "version": "0.5",
-          "date": "2026-11-18T11:48:53Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.5.0/WQManager-0.5-build1-unsigned.ipa",
-          "size": 952702,
+          "version": "0.6.0",
+          "date": "2026-11-28T13:39:34Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.0/WQManager-0.6.0-build6-unsigned.ipa",
+          "size": 1022757,
           "minOSVersion": "26.0"
         }
       ],
@@ -368,10 +377,10 @@
       "iconURL": "https://github.com/zxsos.png",
       "versions": [
         {
-          "version": "3.1.2",
-          "date": "2026-11-27T19:01:14Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.1.2/HGhubX_3.1.2_ios.ipa",
-          "size": 5216729,
+          "version": "3.2.0",
+          "date": "2026-11-28T14:12:09Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.0/HGhubX_3.2.0_ios.ipa",
+          "size": 5320793,
           "minOSVersion": "15.0"
         }
       ],
@@ -538,10 +547,10 @@
       "iconURL": "https://github.com/Reukix.png",
       "versions": [
         {
-          "version": "1.0.5",
-          "date": "2026-11-28T04:36:14Z",
-          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.5/Reloc.ipa",
-          "size": 3777311,
+          "version": "1.0.6",
+          "date": "2026-11-28T17:54:27Z",
+          "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+          "size": 4452977,
           "minOSVersion": "16.0"
         }
       ],
