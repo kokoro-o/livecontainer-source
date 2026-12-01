@@ -31,6 +31,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.32",
+          "buildVersion": "117",
+          "date": "2026-11-30",
+          "size": 2368670,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "localizedDescription": "Back up an app's App Groups (where WhatsApp and others keep most of their data), release notes in the app, file actions that work while searching, and the picked language now applies inside LiveContainer.",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.31",
           "buildVersion": "116",
           "date": "2026-11-28",
@@ -377,10 +386,10 @@
       "iconURL": "https://github.com/zxsos.png",
       "versions": [
         {
-          "version": "3.2.1",
-          "date": "2026-11-29T15:39:47Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.2.1/HGhubX_3.2.1_ios.ipa",
-          "size": 5324985,
+          "version": "3.3.0",
+          "date": "2026-11-30T22:01:11Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.0/HGhubX_3.3.0_ios.ipa",
+          "size": 5341310,
           "minOSVersion": "15.0"
         }
       ],
