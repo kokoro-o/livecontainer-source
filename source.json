@@ -25,11 +25,20 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "File manager for iOS 26 and 27 (worse_query)",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. No jailbreak and no kernel exploit.\n\n• Browse every app's data container, app groups, extension and daemon containers\n• Plist editor and hex viewer/editor; edits are backed up first\n• Select, move across apps, compress and extract ZIPs; import files and whole folders\n• Syntax highlighting, SQLite viewer and media player\n• Back up, restore and clear app data; AirDrop backups as ZIP\n• Cache cleaner\n• Shortcuts actions for files, cache cleaning and app backups\n\niOS 26 and 27 (tested on 26.7.1, 27.0.1 and 27.2.1; on iOS 26, System Data and System Groups are not available). Needs a signer that keeps the App Group entitlement (AltStore, SideStore or Impactor; not Sideloadly).",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. No jailbreak and no kernel exploit.\n\n• Browse every app's data container, app groups, extension and daemon containers\n• Plist editor and hex viewer/editor; edits are backed up first\n• Select, move across apps, compress and extract ZIPs; import files and whole folders\n• Syntax highlighting, SQLite viewer and media player\n• Back up, restore and clear app data; AirDrop backups as ZIP\n• Cache cleaner\n• Shortcuts actions for files, cache cleaning and app backups\n\niOS 26 and 27 (tested on 26.7.1, 27.0.1 and 27.2.1; on iOS 26, System Data and System Groups are not available). Needs a signer that keeps the App Group entitlement (AltStore, SideStore, Impactor, or Sideloadly with a paid developer account).",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.40",
+          "buildVersion": "122",
+          "date": "2026-12-04",
+          "size": 2411848,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
+          "localizedDescription": "See what a restore would change before you run it, restores that ask instead of failing when the app keeps writing, App Group backups that move between devices, three more Shortcuts actions, a crash report in the Log, and faster size measuring.",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.9.32",
           "buildVersion": "117",
@@ -386,10 +395,10 @@
       "iconURL": "https://github.com/zxsos.png",
       "versions": [
         {
-          "version": "3.3.1",
-          "date": "2026-12-02T02:53:45Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.3.1/HGhubX_3.3.1_ios.ipa",
-          "size": 5353722,
+          "version": "3.4.0",
+          "date": "2026-12-04T18:09:06Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.4.0/HGhubX_3.4.0_ios.ipa",
+          "size": 5519253,
           "minOSVersion": "15.0"
         }
       ],
@@ -558,6 +567,15 @@
       "tintColor": "#007AFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.7.2",
+          "buildVersion": "23",
+          "date": "2026-12-04T17:49:08Z",
+          "localizedDescription": "• 修复：同一条公告不再每次打开都弹；「有新版本」的提示也只在真有新版时才出现\n• 修复：个别 ASS 外挂字幕加载时会让 App 闪退\n• 修复：个别域名的证书出问题时，不再误报「检测到抓包」，会自动换别的域名重试\n• 改进：服务器临时抽风时更稳，重连失败不再让原本能用的页面跟着失效，也不会反复重试一直卡着\n• 改进：登录账号的令牌、手机号等敏感信息不再以明文留在本机缓存里\n• 新增：游客账号过期（提示「Expired token」）时，自动换一个新账号并重试，换好后弹一句「当前账号已自动更新」",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
+          "size": 1705590,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.7.1",
           "buildVersion": "22",
