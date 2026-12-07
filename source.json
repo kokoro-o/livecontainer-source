@@ -31,6 +31,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.50",
+          "buildVersion": "124",
+          "date": "2026-12-07",
+          "size": 3618141,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "localizedDescription": "Folder sizes are back where 0.9.40 showed \"size unavailable\", 30 new languages, a separate switch for Shortcuts that read files (shortcuts that list folders or get files need it turned on), and restores that go through when you chose Restore Anyway.",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.9.40",
           "buildVersion": "122",
           "date": "2026-12-04",
@@ -395,10 +404,10 @@
       "iconURL": "https://github.com/zxsos.png",
       "versions": [
         {
-          "version": "3.6.1",
-          "date": "2026-12-07T07:06:38Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.1/HGhubX_3.6.1_ios.ipa",
-          "size": 6761737,
+          "version": "3.6.3",
+          "date": "2026-12-07T19:47:17Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
+          "size": 6879812,
           "minOSVersion": "15.0"
         }
       ],
@@ -463,10 +472,10 @@
       "iconURL": "https://github.com/Predidit.png",
       "versions": [
         {
-          "version": "2.4.8",
-          "date": "2026-12-06T14:02:10Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
-          "size": 30473508,
+          "version": "2.4.9",
+          "date": "2026-12-07T13:44:44Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
           "minOSVersion": "15.0"
         }
       ],
@@ -558,6 +567,23 @@
       "xGithubRepository": "Kianuni/Camlo"
     },
     {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "localizedDescription": "来自 GitHub 官方项目 huami1314/WCLab。",
+      "iconURL": "https://github.com/huami1314.png",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "date": "2026-12-07T12:02:59Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "size": 993354,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "xGithubRepository": "huami1314/WCLab"
+    },
+    {
       "name": "One",
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
@@ -567,6 +593,15 @@
       "tintColor": "#007AFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "24",
+          "date": "2026-12-07T21:33:52Z",
+          "localizedDescription": "• 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n• 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n• 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n• 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n• 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n• 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n• 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n• 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
+          "size": 1743406,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.7.2",
           "buildVersion": "23",
