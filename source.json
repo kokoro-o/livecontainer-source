@@ -395,10 +395,10 @@
       "iconURL": "https://github.com/zxsos.png",
       "versions": [
         {
-          "version": "3.5.7",
-          "date": "2026-12-06T17:36:13Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
-          "size": 6253778,
+          "version": "3.6.1",
+          "date": "2026-12-07T07:06:38Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.1/HGhubX_3.6.1_ios.ipa",
+          "size": 6761737,
           "minOSVersion": "15.0"
         }
       ],
