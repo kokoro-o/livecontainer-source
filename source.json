@@ -348,9 +348,9 @@
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huamidev",
-      "localizedDescription": "来自 GitHub 官方项目 huamidev/GestaltX。",
-      "iconURL": "https://github.com/huamidev.png",
+      "developerName": "huami1314",
+      "localizedDescription": "来自 GitHub 官方项目 huami1314/GestaltX。",
+      "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
           "version": "1.1.1",
@@ -360,7 +360,7 @@
           "minOSVersion": "26.0"
         }
       ],
-      "xGithubRepository": "huamidev/GestaltX"
+      "xGithubRepository": "huami1314/GestaltX"
     },
     {
       "name": "WQManager",
@@ -370,10 +370,10 @@
       "iconURL": "https://github.com/hseons.png",
       "versions": [
         {
-          "version": "0.6.2",
-          "date": "2026-12-01T15:15:00Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-          "size": 1137838,
+          "version": "0.7.0",
+          "date": "2026-12-08T09:50:08Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436,
           "minOSVersion": "26.0"
         }
       ],
@@ -404,10 +404,10 @@
       "iconURL": "https://github.com/zxsos.png",
       "versions": [
         {
-          "version": "3.6.3",
-          "date": "2026-12-07T19:47:17Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.3/HGhubX_3.6.3_ios.ipa",
-          "size": 6879812,
+          "version": "3.6.5",
+          "date": "2026-12-08T10:25:59Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.6.5/HGhubX_3.6.5_ios.ipa",
+          "size": 7031722,
           "minOSVersion": "15.0"
         }
       ],
