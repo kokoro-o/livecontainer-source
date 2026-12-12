@@ -4,6 +4,23 @@
   "subtitle": "GitHub 项目更新聚合",
   "apps": [
     {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "localizedDescription": "来自 GitHub 官方项目 LinkPass888/AirBeep。",
+      "iconURL": "https://github.com/LinkPass888.png",
+      "versions": [
+        {
+          "version": "3.0.4",
+          "date": "2026-12-12T12:26:58Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.4/airbeep-v3.0.4-unsigned.ipa",
+          "size": 259932,
+          "minOSVersion": "18.1"
+        }
+      ],
+      "xGithubRepository": "LinkPass888/AirBeep"
+    },
+    {
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
@@ -62,10 +79,10 @@
       "iconURL": "https://github.com/Kianuni.png",
       "versions": [
         {
-          "version": "1.3.4",
-          "date": "2026-11-20T07:44:48Z",
-          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.4/Camlo_v1.3.4_Bilingual.ipa",
-          "size": 9563095,
+          "version": "1.3.5",
+          "date": "2026-12-12T13:40:42Z",
+          "downloadURL": "https://github.com/Kianuni/Camlo/releases/download/v1.3.5/Camlo_v1.3.5_Bilingual.ipa",
+          "size": 9566762,
           "minOSVersion": "26.0"
         }
       ],
@@ -96,10 +113,10 @@
       "iconURL": "https://github.com/Kianuni.png",
       "versions": [
         {
-          "version": "1.0.8",
-          "date": "2026-11-28T02:48:12Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-          "size": 7081576,
+          "version": "1.0.9",
+          "date": "2026-12-12T13:21:44Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.9/Erosion_v1.0.9_Bilingual.ipa",
+          "size": 7088180,
           "minOSVersion": "26.0"
         }
       ],

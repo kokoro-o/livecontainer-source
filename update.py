@@ -15,6 +15,7 @@ REPOS = [
  ('Camlo','Kianuni/Camlo',None),
  ('WCLab','huami1314/WCLab',None),
  ('iReloc','copymuse/iReloc',None),
+ ('AirBeep','LinkPass888/AirBeep',None),
 ]
 SOURCES = [
  ('One','https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json'),
