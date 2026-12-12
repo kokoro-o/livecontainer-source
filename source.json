@@ -457,10 +457,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "1.0.4",
-          "date": "2026-12-07T12:02:59Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-          "size": 993354,
+          "version": "2.0.3",
+          "date": "2026-12-12T08:55:43Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
           "minOSVersion": "16.0"
         }
       ],
