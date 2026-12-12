@@ -413,10 +413,10 @@
       "iconURL": "https://github.com/zxsos.png",
       "versions": [
         {
-          "version": "3.8.1",
-          "date": "2026-12-11T09:05:19Z",
-          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.1/HGhubX_3.8.1_ios.ipa",
-          "size": 8056993,
+          "version": "3.8.2",
+          "date": "2026-12-11T17:11:25Z",
+          "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
+          "size": 8061957,
           "minOSVersion": "15.0"
         }
       ],
@@ -591,6 +591,23 @@
         }
       ],
       "xGithubRepository": "huami1314/WCLab"
+    },
+    {
+      "name": "iReloc",
+      "bundleIdentifier": "com.ireloc.ios",
+      "developerName": "copymuse",
+      "localizedDescription": "来自 GitHub 官方项目 copymuse/iReloc。",
+      "iconURL": "https://github.com/copymuse.png",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:20:10Z",
+          "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "xGithubRepository": "copymuse/iReloc"
     },
     {
       "name": "One",
