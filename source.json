@@ -123,6 +123,23 @@
       "xGithubRepository": "Kianuni/Erosion-CN"
     },
     {
+      "name": "Facet",
+      "bundleIdentifier": "com.huami.facet",
+      "developerName": "huami1314",
+      "localizedDescription": "来自 GitHub 官方项目 huami1314/Facet。",
+      "iconURL": "https://github.com/huami1314.png",
+      "versions": [
+        {
+          "version": "0.1.6",
+          "date": "2026-12-12T13:28:20Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
+          "size": 752452,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "xGithubRepository": "huami1314/Facet"
+    },
+    {
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
