@@ -232,10 +232,10 @@
       "iconURL": "https://github.com/Predidit.png",
       "versions": [
         {
-          "version": "2.4.9",
-          "date": "2026-12-07T13:44:44Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
-          "size": 30514267,
+          "version": "2.5.0",
+          "date": "2026-12-13T11:51:25Z",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
           "minOSVersion": "15.0"
         }
       ],
@@ -251,6 +251,15 @@
       "tintColor": "#007AFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.0.2",
+          "buildVersion": "26",
+          "date": "2026-12-13T17:15:25Z",
+          "localizedDescription": "• 改进：视频地址改由新的服务提供，详情页的下载按钮会显示文件大小\n• 改进：不再检测抓包，用代理或抓包工具时不会再弹出提示\n• 改进：「我的 → 账号」去掉了会员信息栏，登录账号自己的会员到期仍会显示",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
+          "size": 1585141,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.0.1",
           "buildVersion": "25",
@@ -474,10 +483,10 @@
       "iconURL": "https://github.com/ichitaso.png",
       "versions": [
         {
-          "version": "1.0.9",
-          "date": "2026-12-06T20:19:06Z",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.9/Regitela_1.0.9.ipa",
-          "size": 3863425,
+          "version": "1.1.0",
+          "date": "2026-12-13T21:39:13Z",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
+          "size": 4098466,
           "minOSVersion": "17.0"
         }
       ],
@@ -510,6 +519,24 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.71",
+          "buildVersion": "137",
+          "date": "2026-12-13",
+          "size": 3893984,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "localizedDescription": "Fixes hotd0g on iOS 15, which 0.9.70 broke: every folder was refused, sideloaded and with TrollStore.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.70",
+          "buildVersion": "136",
+          "date": "2026-12-13",
+          "size": 3890990,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
+          "localizedDescription": "hotd0g no longer wears out the Siri Shortcuts service, a build for TrollStore and TrollStore Lite (WQFiles-trollstore.tipa), app names on iOS 16.4, 17.3, 17.7 and 18, the Spectrum theme and Home layouts, Favorites and Exclude by long press, and hints that name the real cause when hotd0g is cut off.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.63",
           "buildVersion": "135",
