@@ -11,11 +11,11 @@
       "iconURL": "https://github.com/LinkPass888.png",
       "versions": [
         {
-          "version": "3.0.5",
-          "date": "2026-12-12T16:10:52Z",
-          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa",
-          "size": 260357,
-          "minOSVersion": "18.1"
+          "version": "3.0.7",
+          "date": "2026-12-14T07:24:35Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa",
+          "size": 256987,
+          "minOSVersion": "26.0"
         }
       ],
       "xGithubRepository": "LinkPass888/AirBeep"
@@ -130,10 +130,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "0.1.6",
-          "date": "2026-12-12T13:28:20Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
-          "size": 752452,
+          "version": "0.2.3",
+          "date": "2026-12-14T12:46:40Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951,
           "minOSVersion": "16.0"
         }
       ],
@@ -246,11 +246,38 @@
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
       "subtitle": "ONE·一个 原生 iOS 客户端",
-      "localizedDescription": "One 是 ONE·一个 的第三方原生 iOS 客户端（SwiftUI，iOS 16+，iPhone / iPad 通用，适配 iPhone Duo）。图文、影视点播、阅读、电台、写真、漫画，系统原生播放器（画中画、AirPlay）和外部播放器，分片多连接并发下载（文件在「文件」App 里），收藏、搜索、评论。安装包是未签名的，由商店用你自己的 Apple ID 签名。",
+      "localizedDescription": "One 是 ONE·一个 的第三方原生 iOS 客户端（SwiftUI，iOS 15+，iPhone / iPad 通用，适配 iPhone Duo）。图文、影视点播、阅读、电台、写真、漫画，系统原生播放器（画中画、AirPlay）和外部播放器，分片多连接并发下载（文件在「文件」App 里），收藏、搜索、评论。安装包是未签名的，由商店用你自己的 Apple ID 签名。",
       "iconURL": "https://raw.githubusercontent.com/ios151/One-releases/main/icon.png",
       "tintColor": "#007AFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.1.2",
+          "buildVersion": "29",
+          "date": "2026-12-14T03:28:49Z",
+          "localizedDescription": "• 改进：电台、影视打开更快，不再多等几秒\n• 改进：只有点播才会去取完整视频，图文、电台、影视这些不再多发请求",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa",
+          "size": 1667780,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.1",
+          "buildVersion": "28",
+          "date": "2026-12-14T01:15:03Z",
+          "localizedDescription": "• 修复：个别游客账号首页提示「已经在其他设备上使用本帐号登录」、点重试没用，现在会自动换一个新账号\n• 改进：登录了自己的账号、视频却只有预览片时，也会像游客一样取完整视频",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
+          "size": 1671867,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.0",
+          "buildVersion": "27",
+          "date": "2026-12-13T22:25:32Z",
+          "localizedDescription": "• 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n• 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
+          "size": 1667902,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.0.2",
           "buildVersion": "26",
@@ -519,6 +546,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.72",
+          "buildVersion": "138",
+          "date": "2026-12-14",
+          "size": 3983302,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "localizedDescription": "Cache Cleaner works on iOS 15 again, a Home button on every folder screen, Go to Path remembers your paths and jumps to the escapes' roots, Exclude takes effect on the first tap, more texts translated. New installations start with Flow.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.71",
           "buildVersion": "137",
