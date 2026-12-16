@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import concurrent.futures, json, os, pathlib, plistlib, re, sys, tempfile, urllib.request, zipfile
+import concurrent.futures, json, os, pathlib, plistlib, re, shutil, sys, tempfile, urllib.request, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent
 REPOS = [
@@ -44,9 +44,10 @@ def release_app(item, previous):
  old=previous.get(repo)
  if old and old.get('versions',[{}])[0].get('downloadURL')==url:
   return old
- data=get(url)
- with tempfile.TemporaryFile() as f:
-  f.write(data); f.seek(0)
+ with tempfile.TemporaryFile(dir=ROOT) as f:
+  req=urllib.request.Request(url,headers={'User-Agent':'Personal-LiveContainer-Source'})
+  with urllib.request.urlopen(req,timeout=120) as r: shutil.copyfileobj(r,f,1024*1024)
+  f.seek(0)
   with zipfile.ZipFile(f) as z:
    paths=[n for n in z.namelist() if re.fullmatch(r'Payload/[^/]+\.app/Info\.plist',n)]
    if len(paths)!=1: raise ValueError('IPA 内找不到唯一主应用 Info.plist')
