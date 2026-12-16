@@ -45,11 +45,11 @@
       "iconURL": "https://github.com/Sle2p.png",
       "versions": [
         {
-          "version": "1.5.30",
-          "date": "2026-12-15T04:23:25Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.30/anich-ios-no_sign-1.5.30.ipa",
-          "size": 25307024,
-          "minOSVersion": "15.0"
+          "version": "1.5.31",
+          "date": "2026-12-16T05:56:05Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "size": 41666992,
+          "minOSVersion": "12.0"
         }
       ],
       "xGithubRepository": "Sle2p/AniCh"
@@ -113,10 +113,10 @@
       "iconURL": "https://github.com/Kianuni.png",
       "versions": [
         {
-          "version": "1.0.10",
-          "date": "2026-12-15T08:44:23Z",
-          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.10/Erosion_v1.0.10_Bilingual.ipa",
-          "size": 7106333,
+          "version": "1.0.11",
+          "date": "2026-12-16T03:08:01Z",
+          "downloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.11/Erosion_v1.0.11_Bilingual.ipa",
+          "size": 7104594,
           "minOSVersion": "26.0"
         }
       ],
@@ -130,10 +130,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "0.2.3",
-          "date": "2026-12-14T12:46:40Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
-          "size": 1597951,
+          "version": "0.2.4",
+          "date": "2026-12-16T08:26:25Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
+          "size": 1620319,
           "minOSVersion": "16.0"
         }
       ],
@@ -312,10 +312,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "2.0.3",
-          "date": "2026-12-12T08:55:43Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
-          "size": 1138249,
+          "version": "2.0.4",
+          "date": "2026-12-16T08:33:55Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
+          "size": 1152477,
           "minOSVersion": "16.0"
         }
       ],
