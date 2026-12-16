@@ -19,7 +19,7 @@ REPOS = [
  ('Facet','huami1314/Facet',None),
 ]
 SOURCES = [
- ('One','https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json'),
+ ('One','https://yu9191.pages.dev/altsource.json'),
  ('WQ Files','https://raw.githubusercontent.com/kolbicz/WQFiles/main/source.json'),
 ]
 
