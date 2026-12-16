@@ -130,10 +130,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "0.2.4",
-          "date": "2026-12-16T08:26:25Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.4/Facet_0.2.4.ipa",
-          "size": 1620319,
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
           "minOSVersion": "16.0"
         }
       ],
@@ -312,10 +312,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "2.0.4",
-          "date": "2026-12-16T08:33:55Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.4/WCLab_2.0.4.ipa",
-          "size": 1152477,
+          "version": "2.0.5",
+          "date": "2026-12-16T08:43:18Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+          "size": 1152643,
           "minOSVersion": "16.0"
         }
       ],
@@ -331,6 +331,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.73",
+          "buildVersion": "139",
+          "date": "2026-12-16",
+          "size": 4009125,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+          "localizedDescription": "Folders as icons, thumbnails for pictures and videos, file kinds in the list, select search results to move or delete them. Files iOS won't let you save open read-only; hotd0g setup opens by itself when it's all that's missing.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.72",
           "buildVersion": "138",
