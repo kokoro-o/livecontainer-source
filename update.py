@@ -17,6 +17,7 @@ REPOS = [
  ('iReloc','copymuse/iReloc',None),
  ('AirBeep','LinkPass888/AirBeep',None),
  ('Facet','huami1314/Facet',None),
+ ('BattLab','huami1314/BattLab',None),
 ]
 SOURCES = [
  ('One','https://yu9191.pages.dev/altsource.json'),

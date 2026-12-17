@@ -55,6 +55,23 @@
       "xGithubRepository": "Sle2p/AniCh"
     },
     {
+      "name": "BattLab",
+      "bundleIdentifier": "com.huami.battlab",
+      "developerName": "huami1314",
+      "localizedDescription": "来自 GitHub 官方项目 huami1314/BattLab。",
+      "iconURL": "https://github.com/huami1314.png",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "date": "2026-12-16T08:41:41Z",
+          "downloadURL": "https://github.com/huami1314/BattLab/releases/download/v0.1.2/BattLab_0.1.2.ipa",
+          "size": 269082,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "xGithubRepository": "huami1314/BattLab"
+    },
+    {
       "name": "Beans Music",
       "bundleIdentifier": "com.beans.app",
       "developerName": "XIaodou0416",
