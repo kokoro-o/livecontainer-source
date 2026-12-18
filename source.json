@@ -288,6 +288,23 @@
       "xSourceURL": "https://yu9191.pages.dev/altsource.json"
     },
     {
+      "name": "PicACG",
+      "bundleIdentifier": "com.picacomic.picacg.picacg",
+      "developerName": "PicACG",
+      "localizedDescription": "来自官网 manhuabika.com 的未签名 IPA。",
+      "iconURL": "https://manhuabika.com/icons/apple-touch-icon-180x180.png",
+      "versions": [
+        {
+          "version": "2.5.85",
+          "date": "2026-05-05T02:15:22Z",
+          "downloadURL": "https://manhuabika.com/down/ipa/PicACG-v2.5.85-unsigned.ipa",
+          "size": 16365340,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "xDirectURL": "https://manhuabika.com/down/ipa/PicACG-v2.5.85-unsigned.ipa"
+    },
+    {
       "name": "placard",
       "bundleIdentifier": "me.ssus.placard",
       "developerName": "frs0n",

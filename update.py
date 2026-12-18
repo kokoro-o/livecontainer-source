@@ -23,6 +23,10 @@ SOURCES = [
  ('One','https://yu9191.pages.dev/altsource.json'),
  ('WQ Files','https://raw.githubusercontent.com/kolbicz/WQFiles/main/source.json'),
 ]
+# 官网直链 IPA（无 GitHub Release）；链接带版本号，出新版需手动改 URL
+DIRECT = [
+ ('PicACG','https://manhuabika.com/down/ipa/PicACG-v2.5.85-unsigned.ipa','PicACG','来自官网 manhuabika.com 的未签名 IPA。','https://manhuabika.com/icons/apple-touch-icon-180x180.png'),
+]
 
 def get(url):
  headers={'User-Agent':'Personal-LiveContainer-Source','Accept':'application/vnd.github+json'}
@@ -62,6 +66,29 @@ def release_app(item, previous):
  if info.get('MinimumOSVersion'): entry['versions'][0]['minOSVersion']=str(info['MinimumOSVersion'])
  return entry
 
+def direct_app(item, previous):
+ name,url,developer,description,icon=item
+ old=previous.get(url)
+ if old: return old
+ with tempfile.TemporaryFile(dir=ROOT) as f:
+  req=urllib.request.Request(url,headers={'User-Agent':'Personal-LiveContainer-Source'})
+  with urllib.request.urlopen(req,timeout=120) as r:
+   modified=r.headers.get('Last-Modified'); shutil.copyfileobj(r,f,1024*1024)
+  size=f.tell(); f.seek(0)
+  with zipfile.ZipFile(f) as z:
+   paths=[n for n in z.namelist() if re.fullmatch(r'Payload/[^/]+\.app/Info\.plist',n)]
+   if len(paths)!=1: raise ValueError('IPA 内找不到唯一主应用 Info.plist')
+   info=plistlib.loads(z.read(paths[0]))
+ date='1970-01-01T00:00:00Z'
+ if modified:
+  import email.utils
+  date=email.utils.parsedate_to_datetime(modified).strftime('%Y-%m-%dT%H:%M:%SZ')
+ entry={'name':name,'bundleIdentifier':info['CFBundleIdentifier'],'developerName':developer,
+        'localizedDescription':description,'iconURL':icon,
+        'versions':[{'version':str(info.get('CFBundleShortVersionString') or ''),'date':date,'downloadURL':url,'size':size}]}
+ if info.get('MinimumOSVersion'): entry['versions'][0]['minOSVersion']=str(info['MinimumOSVersion'])
+ return entry
+
 def source_app(item):
  name,url=item
  data=json.loads(get(url)); apps=data['apps']
@@ -73,18 +100,21 @@ def main():
  old=json.loads(out.read_text()) if out.exists() else {}
  previous={a.get('xGithubRepository'):a for a in old.get('apps',[]) if a.get('xGithubRepository')}
  previous_source={a.get('xSourceURL'):a for a in old.get('apps',[]) if a.get('xSourceURL')}
- apps=[None]*(len(REPOS)+len(SOURCES)); errors=[]
+ previous_direct={a.get('xDirectURL'):a for a in old.get('apps',[]) if a.get('xDirectURL')}
+ apps=[None]*(len(REPOS)+len(SOURCES)+len(DIRECT)); errors=[]
  with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
-  jobs={pool.submit(release_app,item,previous):(i,item[0],item[1],False) for i,item in enumerate(REPOS)}
-  jobs.update({pool.submit(source_app,item):(len(REPOS)+i,item[0],item[1],True) for i,item in enumerate(SOURCES)})
+  jobs={pool.submit(release_app,item,previous):(i,item[0],item[1],'repo') for i,item in enumerate(REPOS)}
+  jobs.update({pool.submit(source_app,item):(len(REPOS)+i,item[0],item[1],'source') for i,item in enumerate(SOURCES)})
+  jobs.update({pool.submit(direct_app,item,previous_direct):(len(REPOS)+len(SOURCES)+i,item[0],item[1],'direct') for i,item in enumerate(DIRECT)})
   for future in concurrent.futures.as_completed(jobs):
-   i,name,key,is_source=jobs[future]
+   i,name,key,kind=jobs[future]
    try:
     app=future.result()
-    if is_source: app['xSourceURL']=key
+    if kind=='source': app['xSourceURL']=key
+    if kind=='direct': app['xDirectURL']=key
     apps[i]=app; print('OK',name, app.get('versions',[{}])[0].get('version'),flush=True)
    except Exception as e:
-    apps[i]=(previous_source if is_source else previous).get(key)
+    apps[i]=({'source':previous_source,'direct':previous_direct}.get(kind,previous)).get(key)
     errors.append(name+': '+str(e)); print('ERROR',errors[-1],flush=True)
  apps=[a for a in apps if a]
  apps.sort(key=lambda app: app['name'].casefold())
