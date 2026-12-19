@@ -45,10 +45,10 @@
       "iconURL": "https://github.com/Sle2p.png",
       "versions": [
         {
-          "version": "1.5.31",
-          "date": "2026-12-16T05:56:05Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
-          "size": 41666992,
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
           "minOSVersion": "12.0"
         }
       ],
@@ -329,10 +329,10 @@
       "iconURL": "https://github.com/ichitaso.png",
       "versions": [
         {
-          "version": "1.1.0",
-          "date": "2026-12-13T21:39:13Z",
-          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.0/Regitela_1.1.0.ipa",
-          "size": 4098466,
+          "version": "1.1.1",
+          "date": "2026-12-19T14:19:51Z",
+          "downloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.1.1/Regitela_1.1.1.ipa",
+          "size": 4147230,
           "minOSVersion": "17.0"
         }
       ],
