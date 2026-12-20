@@ -45,10 +45,10 @@
       "iconURL": "https://github.com/Sle2p.png",
       "versions": [
         {
-          "version": "1.5.31",
-          "date": "2026-12-16T05:56:05Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
-          "size": 41666992,
+          "version": "1.5.32",
+          "date": "2026-12-19T13:42:45Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
+          "size": 41738581,
           "minOSVersion": "12.0"
         }
       ],
@@ -147,10 +147,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "0.2.5",
-          "date": "2026-12-16T08:44:08Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
-          "size": 1621341,
+          "version": "0.2.6",
+          "date": "2026-12-20T17:15:54Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
           "minOSVersion": "16.0"
         }
       ],
@@ -346,10 +346,10 @@
       "iconURL": "https://github.com/Mikasa-san.png",
       "versions": [
         {
-          "version": "2.6",
-          "date": "2026-12-20T11:52:51Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
-          "size": 8113947,
+          "version": "2.6.2",
+          "date": "2026-12-20T16:20:07Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
+          "size": 8206274,
           "minOSVersion": "26.0"
         }
       ],
@@ -382,6 +382,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20",
+          "size": 4250537,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "localizedDescription": "Windows keep several places open at once, each with its own tabs. Favorites can be reordered, thumbnails load more reliably, and SQLite databases keep their -wal through copy, delete, import and restore. Many smaller fixes from a full code review.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.75",
           "buildVersion": "141",
