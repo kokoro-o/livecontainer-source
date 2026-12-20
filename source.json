@@ -45,10 +45,10 @@
       "iconURL": "https://github.com/Sle2p.png",
       "versions": [
         {
-          "version": "1.5.32",
-          "date": "2026-12-19T13:42:45Z",
-          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.32/anich-ios-no_sign-1.5.32.ipa",
-          "size": 41738581,
+          "version": "1.5.31",
+          "date": "2026-12-16T05:56:05Z",
+          "downloadURL": "https://github.com/Sle2p/AniCh/releases/download/1.5.31/anich-ios-no_sign-1.5.31.ipa",
+          "size": 41666992,
           "minOSVersion": "12.0"
         }
       ],
@@ -337,6 +337,23 @@
         }
       ],
       "xGithubRepository": "ichitaso/Regitela"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "developerName": "Mikasa-san",
+      "localizedDescription": "来自 GitHub 官方项目 Mikasa-san/Samae。",
+      "iconURL": "https://github.com/Mikasa-san.png",
+      "versions": [
+        {
+          "version": "2.6",
+          "date": "2026-12-20T11:52:51Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6/Samae-v2.6.ipa",
+          "size": 8113947,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "xGithubRepository": "Mikasa-san/Samae"
     },
     {
       "name": "WCLab",

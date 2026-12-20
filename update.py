@@ -18,6 +18,7 @@ REPOS = [
  ('AirBeep','LinkPass888/AirBeep',None),
  ('Facet','huami1314/Facet',None),
  ('BattLab','huami1314/BattLab',None),
+ ('Samae','Mikasa-san/Samae',None),
 ]
 SOURCES = [
  ('One','https://yu9191.pages.dev/altsource.json'),
