@@ -164,10 +164,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "1.1.1",
-          "date": "2026-11-13T16:46:05Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794,
+          "version": "1.2.0",
+          "date": "2026-12-22T13:32:33Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
+          "size": 7135513,
           "minOSVersion": "26.0"
         }
       ],
@@ -346,10 +346,10 @@
       "iconURL": "https://github.com/Mikasa-san.png",
       "versions": [
         {
-          "version": "2.6.2",
-          "date": "2026-12-20T16:20:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.6.2/Samae-v2.6.2.ipa",
-          "size": 8206274,
+          "version": "2.7",
+          "date": "2026-12-22T03:37:58Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
+          "size": 8624989,
           "minOSVersion": "26.0"
         }
       ],
@@ -382,6 +382,15 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22",
+          "size": 4304521,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "localizedDescription": "A pie chart shows what takes up space in a folder. Importing a folder can merge into an existing one. Search in text files, a compact list with one line per item, WebP pictures and animated GIFs. Library/Caches and Preferences open again on iOS 27.2 and later.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.80",
           "buildVersion": "143",
