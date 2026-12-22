@@ -164,10 +164,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2026-12-22T13:32:33Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.0/GestaltX_1.2.0.ipa",
-          "size": 7135513,
+          "version": "1.2.4",
+          "date": "2026-12-22T17:32:00Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
           "minOSVersion": "26.0"
         }
       ],
@@ -346,10 +346,10 @@
       "iconURL": "https://github.com/Mikasa-san.png",
       "versions": [
         {
-          "version": "2.7",
-          "date": "2026-12-22T03:37:58Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7/Samae-v2.7.ipa",
-          "size": 8624989,
+          "version": "2.7.1",
+          "date": "2026-12-22T15:27:07Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
+          "size": 8638961,
           "minOSVersion": "26.0"
         }
       ],
