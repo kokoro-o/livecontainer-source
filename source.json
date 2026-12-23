@@ -813,10 +813,10 @@
       "iconURL": "https://github.com/hseons.png",
       "versions": [
         {
-          "version": "0.7.2",
-          "date": "2026-12-22T04:30:47Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.2/WQManager-0.7.2.ipa",
-          "size": 1823141,
+          "version": "0.7.3",
+          "date": "2026-12-23T08:08:16Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.3/WQManager-0.7.3.ipa",
+          "size": 1830324,
           "minOSVersion": "26.0"
         }
       ],
