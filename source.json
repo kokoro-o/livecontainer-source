@@ -346,10 +346,10 @@
       "iconURL": "https://github.com/Mikasa-san.png",
       "versions": [
         {
-          "version": "2.7.1",
-          "date": "2026-12-22T15:27:07Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/2.7.1/Samae-v2.7.1.ipa",
-          "size": 8638961,
+          "version": "3.0.2",
+          "date": "2026-12-27T13:17:34Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
+          "size": 17634007,
           "minOSVersion": "26.0"
         }
       ],
