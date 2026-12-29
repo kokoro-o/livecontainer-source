@@ -147,10 +147,10 @@
       "iconURL": "https://github.com/huami1314.png",
       "versions": [
         {
-          "version": "0.2.6",
-          "date": "2026-12-20T17:15:54Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
-          "size": 2621336,
+          "version": "0.4.0",
+          "date": "2026-12-29T05:34:22Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.0/Facet_0.4.0.ipa",
+          "size": 3953348,
           "minOSVersion": "16.0"
         }
       ],
@@ -346,10 +346,10 @@
       "iconURL": "https://github.com/Mikasa-san.png",
       "versions": [
         {
-          "version": "3.0.2",
-          "date": "2026-12-27T13:17:34Z",
-          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.0.2/Samae_3.0.2.ipa",
-          "size": 17634007,
+          "version": "3.1",
+          "date": "2026-12-29T06:55:45Z",
+          "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.1/Samae_3.1.ipa",
+          "size": 19092895,
           "minOSVersion": "26.0"
         }
       ],
